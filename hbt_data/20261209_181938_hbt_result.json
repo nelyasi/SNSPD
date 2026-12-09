@@ -1,0 +1,92 @@
+{
+  "created": "20261209_181938",
+  "started": "2026-12-09T18:18:12",
+  "g2_0": 1.00335,
+  "g2_0_err": 0.01844,
+  "g2_0_from_singles": 0.90051,
+  "g2_0_dark_corrected": 1.00335,
+  "g2_0_dark_corrected_err": 0.01844,
+  "chunk_g2_0": [
+    0.9825,
+    1.13197,
+    0.94126,
+    1.01929,
+    0.98658,
+    0.86833,
+    0.99681,
+    1.01585,
+    1.01262,
+    1.07998
+  ],
+  "chunk_g2_0_err": [
+    0.05804,
+    0.06181,
+    0.0563,
+    0.05861,
+    0.05759,
+    0.0542,
+    0.05799,
+    0.0585,
+    0.05842,
+    0.0613
+  ],
+  "chunk_chi2_dof": 1.521,
+  "acquisition_s": 80.0,
+  "singles_Hz": {
+    "A": 141742.775,
+    "B": 145281.05
+  },
+  "coincidences_signal": 2967,
+  "coincidences_total": 2420030,
+  "settings": {
+    "channels": {
+      "A": "start",
+      "B": "1"
+    },
+    "bin_ps": 100,
+    "n_bins": 16384,
+    "center_delay_ps": 819200,
+    "zero_offset_ps": 0,
+    "auto_zero_shift_ns": 0.0,
+    "signal_ns": 1.0,
+    "background_ns": [
+      200,
+      800
+    ],
+    "target_sigma": 0.02,
+    "n_chunks": 10
+  },
+  "laser": {
+    "channel": "1,1,1",
+    "wavelength_nm": 1550.0,
+    "frequency_THz": 193.4145,
+    "power_dBm": 9.5,
+    "on": true
+  },
+  "channel_configs": {
+    "start": {
+      "source": "fallback",
+      "commands": [
+        "STARt:ENABle ON",
+        "STARt:COUPling DC",
+        "STARt:EDGE RISing",
+        "STARt:THREshold 0.1500V"
+      ],
+      "threshold_V": 0.15,
+      "dark_Hz": 0.0,
+      "dark_err_Hz": 0.0
+    },
+    "1": {
+      "source": "fallback",
+      "commands": [
+        "INPUt1:ENABle ON",
+        "INPUt1:COUPling DC",
+        "INPUt1:EDGE RISing",
+        "INPUt1:THREshold 0.1500V"
+      ],
+      "threshold_V": 0.15,
+      "dark_Hz": 0.0,
+      "dark_err_Hz": 0.0
+    }
+  }
+}
